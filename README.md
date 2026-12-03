@@ -1,9 +1,9 @@
 ## Hi! I'm Birt! 
-I'm a Computer Engineering student and hobbyist game developer. I enjoy creating games, writing music, creaitng art and collaborating with others!
+I'm a Computer Engineering student and hobbyist game developer. I enjoy creating games, writing music, making art and collaborating with others!
 
 
 ## - My current project:
-Lucked Out!: A faced paced 2D Brawler I'm devloping in Unity
+Lucked Out!: A fast paced 2D Brawler I'm developing in Unity
 
 https://github.com/NellFinn-dev/LuckedOut
 
@@ -30,7 +30,7 @@ https://github.com/NellFinn-dev/Aquapolis---2024-2025-BPA-Submission
 
 Feel free to explore my work or reach out! I'm always open to collaboration
 
-https://btoasttt.carrd.co/
+https://toastttgames.com/
 
 https://bsky.app/profile/butteredtoasttt.bsky.social 
 
