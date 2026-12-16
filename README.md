@@ -22,7 +22,7 @@ https://github.com/NellFinn-dev/Mechanical-Morbs---2023-2024-BPA-Submission
 ![ezgif-62cc0befc8869e69](https://github.com/user-attachments/assets/7608a74e-06d7-4082-88d4-660b26c93603)
 
 
-Aqaupolis - Bpa 2024-2025 SET submission (Team credits, documentation and source code on this page)
+Aquapolis - Bpa 2024-2025 SET submission (Team credits, documentation and source code on this page)
 
 https://github.com/NellFinn-dev/Aquapolis---2024-2025-BPA-Submission
 
